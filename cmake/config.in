@@ -1,0 +1,6 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+if(@VF_WITH_MODELFSTC@)
+ find_dependency(vmar_modelfstc 0.3.0 EXACT CONFIG)
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/vmar_homeofstcTargets.cmake")

@@ -1,0 +1,8 @@
+Internal ctest changing into directory: /Users/rubenmorevalencia/Downloads/vMAR_HomeoEntro_0_1_0/vMAR.HomeoFSTC/build-san
+Test project /Users/rubenmorevalencia/Downloads/vMAR_HomeoEntro_0_1_0/vMAR.HomeoFSTC/build-san
+    Start 1: core_contract
+1/1 Test #1: core_contract ....................   Passed    0.22 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.23 sec

@@ -1,0 +1,6 @@
+build*/
+stage/
+*.so
+*.dylib
+__pycache__/
+.Rhistory
